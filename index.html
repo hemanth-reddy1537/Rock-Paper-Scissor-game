@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor game</title>
+    <link rel="stylesheet" href="./style.css" >
+</head>
+<body>
+    <h1>Rock Paper Scissor</h1>
+    <p class="caption">Play your game against to the computer </p>
+    <button class="rules">Know rules</button>
+    <div id="showRules" style="display: none;">
+        <h4>It's an itreative process</h4>
+        <p>1.Rock beats Scissor</p>
+        <p>2.Siccors beats paper</p>
+        <p>3.Paper beats Rocks</p>
+        <button id="closeRules">Close </button>
+    </div>
+    <div class="choices">
+        <div class="choice" id="rock">
+            <img src="./images/rock.png" alt="image respresnting the rock">
+        </div>
+        <div class="choice" id="paper">
+            <img src="./images/paper.png" alt="image respresnting the paper">
+        </div>
+        <div class="choice" id="scissor">
+            <img src="./images/scissor.png" alt="image respresnting the scissor ">
+        </div>
+    </div>
+    <div class="score-board">
+        <div class="score">
+            <p id="you">0</p>
+            <p>YOU</p>
+        </div>
+        <div class="score">
+            <p id="computer">0</p>
+            <p>Computer</p>
+        </div>
+    </div>
+    <div class="turn">
+        <p id="msg">Play your move</p>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
